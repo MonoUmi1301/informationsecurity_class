@@ -75,7 +75,7 @@ docker network create wordpress
 
 # เช็ครายการ Network
 docker network ls
-
+password: !4RQRRJ%Tvr3b%XeJj
 # 1. รัน MySQL (กำหนดรหัสผ่านและเชื่อม Network) 
 docker run --name mysql --network wordpress -e MYSQL_ROOT_PASSWORD=1111 -e MYSQL_DATABASE=wordpress_db -e MYSQL_USER=wordpress -e MYSQL_PASSWORD=wordpress -d mysql:5.7
 

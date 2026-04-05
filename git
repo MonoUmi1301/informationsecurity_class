@@ -98,3 +98,6 @@ git status
 git add .
 git commit -m "อธิบายสิ่งที่แก้"
 git push
+
+ลบไฟล์ที่ลงในกิต
+git rm filename.ex
